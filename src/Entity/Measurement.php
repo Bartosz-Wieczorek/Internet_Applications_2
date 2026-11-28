@@ -124,4 +124,12 @@ class Measurement
 
         return $this;
     }
+    public function getFahrenheit(): ?float
+    {
+        if ($this->getCelsius() == null) {
+            return null;
+        }
+
+        return (float) $this->getCelsius() * 9 / 5 + 32;
+    }
 }
